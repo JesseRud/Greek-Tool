@@ -1,0 +1,1 @@
+GST.put("lex/zb",{"ζβελθιουρδοσ":[{"l":"Ζβελθίουρδος","p":"name","en":["Zibelthiurdos, a Thracian storm-god"],"h":"Ζβελθίουρδος • (Zbelthíourdos) m (genitive Ζβελθίουρδου); second declension"}],"ζβελσουρδοσ":[{"l":"Ζβελσοῦρδος","x":1}],"ζβιχ":[{"l":"ζβίχ","x":1}]});

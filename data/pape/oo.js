@@ -1,0 +1,1 @@
+GST.put("pape/oo",{"οον":[["ὄον","<b>ὄον</b>, <i>τό</i>, die Frucht des Sperberbaumes, Sperber-, Arles- od. Adlersbeere, von den Griechen eingemacht und gegessen, <i>Plat. Conv</i>. 190 d."]],"οου":[["ὅου","<b>ὅου</b>, ep. = <i>οὗ</i>, von <i>ὅς, ὅ</i>, <i>Il</i>. 2, 325 <i>Od</i>. 1, 70 <i>h. Apoll</i>. 158."]]});

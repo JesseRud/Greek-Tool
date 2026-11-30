@@ -1,0 +1,1 @@
+GST.put("lex/km",{"κμελεθρον":[{"l":"κμέλεθρον","p":"noun","en":["beam"],"h":"κμέλεθρον • (kmélethron) n (genitive κμέλεθρου); second declension","s":"beam","x":1,"pa":1,"ps":"nach in"}],"κμητοσ":[{"l":"κμητός","s":"wrought; scratch","x":1,"pa":1,"ps":"Anstrengung verfertigt"}]});

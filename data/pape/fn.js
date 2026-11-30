@@ -1,0 +1,1 @@
+GST.put("pape/fn",{"φνει":[["φνεί","<b>φνεί</b>, kom. Nachbildung des schnaubenden Nasenlautes <i>phn; Luc. lexiph</i>. 19 vrbdt <i>οὐδ' ὅσον τοῠ γρὺ καὶ τοῦ φνεὶ φροντι οῠμεν αὐτοῠ</i>; auch wird es <i>E. M</i> 796, 45 aus <i>Ar</i>. als nachgeahmter Vogellaut angeführt."]]});

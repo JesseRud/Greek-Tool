@@ -1,0 +1,1 @@
+GST.put("pape/eh",{"εηκα":[["ἕηκα","<b>ἕηκα</b>, <i>aor</i>. zu <i>ἵημι</i>, ep."]],"εην":[["ἔην","<b>ἔην</b>, = <i>ἦν</i>, er war, ep.; <i>Il</i>. 11, 762 hat Bekker in der ersten Person mit Spitzner <i>ἔον</i> geschr."]],"εηοσ":[["ἐῆος","<b>ἐῆος</b>, <i>gen</i>. von <i>ἐΰς</i>, w. m. s."]]});

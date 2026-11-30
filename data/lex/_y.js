@@ -1,0 +1,1 @@
+GST.put("lex/_y",{"͵ψ":[{"l":"͵Ψ","p":"num","de":["ἑβδομήκοντα μυριάδες (hebdomēkonta myriades^☆) ^(→ grc) „siebenhunderttausend“"]},{"l":"͵ψ","p":"num","de":["ἑβδομήκοντα μυριάδες (hebdomēkonta myriades^☆) ^(→ grc) „siebenhunderttausend“"]}]});

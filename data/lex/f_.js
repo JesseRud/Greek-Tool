@@ -1,0 +1,1 @@
+GST.put("lex/f_",{"φ, φ, φι":[{"l":"Φ, φ, φῖ","pa":1,"ps":"Es ist erst später in das Alphabet aufgenommen als Zeichen für die früher durch ausgedrückte Aspiration des, also durch wiederzugeben, obgleich die Griechen das…"}]});

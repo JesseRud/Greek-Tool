@@ -1,0 +1,1 @@
+GST.put("lex/oo",{"οοιγα":[{"l":"ὄοιγα","s":"the fruit of the service-tree; of whom","x":1}],"οον":[{"l":"ὄον","p":"noun","en":["the sorb apple, fruit of the service tree"],"h":"ὄον • (óon) n (genitive ὄου); second declension","pa":1,"ps":"die Frucht des Sperberbaumes, Sperber-, Arles- od"}],"οου":[{"l":"ὅου","pa":1}]});

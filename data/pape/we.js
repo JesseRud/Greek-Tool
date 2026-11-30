@@ -1,0 +1,1 @@
+GST.put("pape/we",{"ωε":[["ὠέ","<b>ὠέ</b>, Ausruf des Schmerzes, o weh! S. <i>ὠή</i>."]],"ωεον":[["ὤεον","<b>ὤεον</b>, <i>τό</i>, poet. statt <i>ὤϊον</i>, das Ei; <i>Ibyc</i>. 15; <i>Arat</i>. u.<i> Nic. Th</i>. 192; vgl. <i>Ath</i>. II, 57 <i>f</i>."]]});

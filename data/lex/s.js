@@ -1,0 +1,1 @@
+GST.put("lex/s",{"σ":[{"l":"Σ","s":"shin; sigma; semicircular couch","x":1},{"l":"ς’","s":"ς’, by apostr. for δέ; also, though rarely, for σοί;  v. σύ .  II. for σά, but in Hom. only in phrases τὰ ς’ αὐτοῦ, τὰ ς…","x":1}]});

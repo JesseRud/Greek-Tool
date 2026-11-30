@@ -1,0 +1,1 @@
+GST.put("lex/m",{"μ":[{"l":"μ̊","p":"noun","en":["a degree (°)"],"h":"μ̊ • (m̊)"},{"l":"μ","s":"μ, μῦ, τό,  Ion.   μῶ Democr. 19 : indecl., thirteenth (later twelfth) letter of the Gr. alphabet: as numeral μ́ = 40, b…","x":1},{"l":"μ’","x":1},{"l":"μ'","pa":1}]});

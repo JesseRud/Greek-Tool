@@ -1,0 +1,1 @@
+GST.put("pape/hh",{"ηηδει":[["ἠήδει","<b>ἠήδει</b>, poet. = <i>ἤδει</i>, <i>plusqpf</i>. zu <i>οἶδα</i>."]],"ηην":[["ἤην","<b>ἤην</b>, ep. = <i>ἔην, ἦν</i>, er war."]],"ηηρ":[["ἠήρ","<b>ἠήρ</b>, <i>έρος, ἡ</i>, auch <i>ὁ</i>, im <i>nom</i>. nur <i>Hippocr</i>., = <i>ἀήρ</i>, die übrigen Casus <i>Hom., Her</i>., s. unter <i>ἀήρ</i>."]]});

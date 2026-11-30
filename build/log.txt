@@ -1,0 +1,122 @@
+﻿[18:10:42] CTS-Metadaten: 100 Autoren, 826 Werke
+[18:10:42] Treebank tlg0003.tlg001.perseus-grc1.1.tb.xml: 22337 Wörter
+[18:10:42] Treebank tlg0007.tlg004.perseus-grc1.tb.xml: 9384 Wörter
+[18:10:42] Treebank tlg0007.tlg015.perseus-grc1.tb.xml: 10056 Wörter
+[18:10:42] Treebank tlg0008.tlg001.perseus-grc1.12.tb.xml: 17887 Wörter
+[18:10:42] Treebank tlg0008.tlg001.perseus-grc1.13.tb.xml: 21735 Wörter
+[18:10:42] Treebank tlg0011.tlg001.perseus-grc2.tb.xml: 7353 Wörter
+[18:10:43] Treebank tlg0011.tlg002.perseus-grc2.tb.xml: 7427 Wörter
+[18:10:43] Treebank tlg0011.tlg003.perseus-grc1.tb.xml: 7947 Wörter
+[18:10:43] Treebank tlg0011.tlg004.perseus-grc1.tb.xml: 9362 Wörter
+[18:10:43] Treebank tlg0011.tlg005.perseus-grc2.tb.xml: 8768 Wörter
+[18:10:44] Treebank tlg0012.tlg001.perseus-grc1.tb.xml: 112671 Wörter
+[18:10:45] Treebank tlg0012.tlg002.perseus-grc1.tb.xml: 87657 Wörter
+[18:10:45] Treebank tlg0013.tlg002.perseus-grc1.tb.xml: 3376 Wörter
+[18:10:45] Treebank tlg0016.tlg001.perseus-grc1.1.tb.xml: 29065 Wörter
+[18:10:46] Treebank tlg0020.tlg001.perseus-grc1.tb.xml: 7043 Wörter
+[18:10:46] Treebank tlg0020.tlg002.perseus-grc1.tb.xml: 5927 Wörter
+[18:10:46] Treebank tlg0020.tlg003.perseus-grc1.tb.xml: 3313 Wörter
+[18:10:46] Treebank tlg0059.tlg001.perseus-grc1.tb.xml: 5171 Wörter
+[18:10:46] Treebank tlg0060.tlg001.perseus-grc3.11.tb.xml: 23041 Wörter
+[18:10:46] Treebank tlg0085.tlg001.perseus-grc2.tb.xml: 4952 Wörter
+[18:10:46] Treebank tlg0085.tlg002.perseus-grc2.tb.xml: 5219 Wörter
+[18:10:46] Treebank tlg0085.tlg003.perseus-grc2.tb.xml: 5973 Wörter
+[18:10:46] Treebank tlg0085.tlg004.perseus-grc2.tb.xml: 5147 Wörter
+[18:10:47] Treebank tlg0085.tlg005.perseus-grc1.tb.xml: 8259 Wörter
+[18:10:47] Treebank tlg0085.tlg006.perseus-grc2.tb.xml: 4749 Wörter
+[18:10:47] Treebank tlg0085.tlg007.perseus-grc1.tb.xml: 5345 Wörter
+[18:10:47] Treebank tlg0096.tlg002.opp-grc2.1-53.tb.xml: 4361 Wörter
+[18:10:47] Treebank tlg0540.tlg001.perseus-grc1.tb.xml: 2428 Wörter
+[18:10:47] Treebank tlg0540.tlg014.perseus-grc1.tb.xml: 2430 Wörter
+[18:10:47] Treebank tlg0540.tlg015.perseus-grc1.tb.xml: 603 Wörter
+[18:10:47] Treebank tlg0540.tlg023.perseus-grc1.tb.xml: 778 Wörter
+[18:10:47] Treebank tlg0543.tlg001.perseus-grc1.tb.xml: 25632 Wörter
+[18:10:47] Treebank tlg0548.tlg001.perseus-grc1.1.1.1-1.4.1.tb.xml: 1066 Wörter
+[18:10:47] Treebank-Formen: 90703
+[18:10:48] wikt_de.jsonl: 2186 Einträge, Formen gesamt 92919, Lemmata 1367
+[18:10:58]   wikt_en.jsonl: 20000 Einträge
+[18:11:06]   wikt_en.jsonl: 40000 Einträge
+[18:11:11]   wikt_en.jsonl: 60000 Einträge
+[18:11:13] wikt_en.jsonl: 68019 Einträge, Formen gesamt 1323865, Lemmata 20474
+[18:11:13]   LSJ grc.lsj.perseus-eng18.xml fertig
+[18:11:13]   LSJ grc.lsj.perseus-eng19.xml fertig
+[18:11:13]   LSJ grc.lsj.perseus-eng15.xml fertig
+[18:11:14]   LSJ grc.lsj.perseus-eng7.xml fertig
+[18:11:14]   LSJ grc.lsj.perseus-eng26.xml fertig
+[18:11:14]   LSJ grc.lsj.perseus-eng20.xml fertig
+[18:11:15]   LSJ grc.lsj.perseus-eng27.xml fertig
+[18:11:16]   LSJ grc.lsj.perseus-eng8.xml fertig
+[18:11:16]   LSJ grc.lsj.perseus-eng2.xml fertig
+[18:11:17]   LSJ grc.lsj.perseus-eng12.xml fertig
+[18:11:18]   LSJ grc.lsj.perseus-eng3.xml fertig
+[18:11:19]   LSJ grc.lsj.perseus-eng9.xml fertig
+[18:11:19]   LSJ grc.lsj.perseus-eng23.xml fertig
+[18:11:21]   LSJ grc.lsj.perseus-eng16.xml fertig
+[18:11:21]   LSJ grc.lsj.perseus-eng24.xml fertig
+[18:11:21]   LSJ grc.lsj.perseus-eng10.xml fertig
+[18:11:22]   LSJ grc.lsj.perseus-eng4.xml fertig
+[18:11:24]   LSJ grc.lsj.perseus-eng13.xml fertig
+[18:11:24]   LSJ grc.lsj.perseus-eng25.xml fertig
+[18:11:25]   LSJ grc.lsj.perseus-eng14.xml fertig
+[18:11:26]   LSJ grc.lsj.perseus-eng21.xml fertig
+[18:11:30]   LSJ grc.lsj.perseus-eng22.xml fertig
+[18:11:30]   LSJ grc.lsj.perseus-eng11.xml fertig
+[18:11:31]   LSJ grc.lsj.perseus-eng1.xml fertig
+[18:11:32]   LSJ grc.lsj.perseus-eng5.xml fertig
+[18:11:32]   LSJ grc.lsj.perseus-eng6.xml fertig
+[18:11:32]   LSJ grc.lsj.perseus-eng17.xml fertig
+[18:11:35] LSJ: 116497 Einträge
+[18:11:35] Perseus-Texte: 768 Werke
+[18:11:36]   100 Texte verarbeitet
+[18:11:38]   200 Texte verarbeitet
+[18:11:40]   300 Texte verarbeitet
+[18:11:44]   400 Texte verarbeitet
+[18:11:46]   500 Texte verarbeitet
+[18:11:47]   600 Texte verarbeitet
+[18:11:51]   700 Texte verarbeitet
+[18:11:52] Texte gesamt: 775
+[18:11:52] Textindex: 775 Werke
+[18:12:03] Morphologie: 1323865 Analysen in 411 Dateien
+[18:12:06] Lexikon: 122050 Lemmata (1367 mit deutscher Bedeutung)
+[18:12:06] Unbekannte Wiktionary-Tags (Top 40):
+   form-of 49833
+   adverbial 5591
+   alt-of 1937
+   declension-2 1098
+   declension-1 1050
+   alternative 592
+   abbreviation 517
+   morpheme 398
+   declension-3 214
+   middle-infinitive 134
+   imperfective 90
+   diminutive 62
+   past 62
+   with-genitive 49
+   contraction 44
+   indeclinable 43
+   in-compounds 36
+   rare 34
+   ordinal 32
+   unstressed 27
+   stressed 23
+   enclitic 15
+   particle 13
+   augmented 10
+   root 9
+   in-plural 8
+   Greek 7
+   epic 6
+   cardinal 6
+   uncommon 6
+   discourse 5
+   Medieval 5
+   emphatic 5
+   ellipsis 5
+   iterative 5
+   inanimate 5
+   Cypriot 4
+   negative 4
+   error-unknown-tag 4
+   modal 4
+[18:12:06] Fertig.

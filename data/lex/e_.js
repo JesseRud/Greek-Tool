@@ -1,0 +1,1 @@
+GST.put("lex/e_",{"ε ψιλον":[{"l":"ἔ ψιλόν","p":"noun","en":["epsilon, the name for the fifth letter Ε (E), ε (e) of the Ancient Greek alphabet."],"h":"ἒ ψιλόν • (è psilón) n (indeclinable)"}],"ε-":[{"l":"ἐ-","p":"prefix","en":["the augment, a prefix marking indicative past tenses"],"h":"ἐ- • (e-)"}]});

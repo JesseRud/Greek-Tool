@@ -1,0 +1,1 @@
+GST.put("lex/h_",{"η(2)":[{"l":"ἤ(2)","pa":1,"ps":"entweder; sonst, außerdem; in der Frage; ist es nicht etwa so, oder"},{"l":"ἦ(2)","pa":1}],"η(3)":[{"l":"ἤ(3)","pa":1,"ps":"Interjection, die Aufmerksamkeit rege zu machen, he!, st, st! nur stille."}],"η, η, ητα":[{"l":"Η, η, ῆτα","pa":1,"ps":"Das Zeichen diente ursprünglich zur Bezeichnung des"}]});

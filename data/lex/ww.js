@@ -1,0 +1,1 @@
+GST.put("lex/ww",{"ωω":[{"l":"ὠώ","s":"ὠώ,  v. ὦ ̔ὤ̓. ","x":1}],"ωωδησ":[{"l":"ᾠώδης","p":"adj","en":["egg-like","oval"],"h":"ᾠώδης • (oiódes) m or f (neuter ᾠῶδες); third declension","s":"egg-like; oval","x":1},{"l":"ὠώδης","pa":1,"ps":"zsgzgn statt, eiartig, eiförmig, eirund"}]});

@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Greek Study Tool</title>
+<meta name="theme-color" content="#8a3b1e">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Griechisch">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="app/icons/apple-touch-icon.png">
+<link rel="icon" type="image/png" href="app/icons/icon-192.png">
+<link rel="stylesheet" href="app/fonts/fonts.css">
+<link rel="stylesheet" href="app/style.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand"><span class="logo">Λ</span><div><b>Greek Study Tool</b><small id="stats">lädt …</small></div></div>
+  <nav class="tabs" role="tablist">
+    <button data-tab="analyze" class="active">Bestimmen</button>
+    <button data-tab="dict">Wörterbuch</button>
+    <button data-tab="gemoll">Gemoll</button>
+    <button data-tab="texts">Texte</button>
+    <button data-tab="vocab">Merkliste <span id="vocabCount" class="count"></span></button>
+  </nav>
+  <div class="top-actions">
+    <button id="offlineBtn" class="icon-btn" title="Offline-Daten">⤓</button>
+    <button id="themeBtn" class="icon-btn" title="Hell/Dunkel">◐</button>
+  </div>
+</header>
+
+<dialog id="offlineDlg" class="dlg">
+  <div class="dlg-head"><b>Offline-Nutzung</b><button class="icon-btn" data-close>✕</button></div>
+  <div class="dlg-body">
+    <p class="muted" id="offlineIntro"></p>
+    <div id="offlinePacks"></div>
+    <p class="muted" id="offlineStorage"></p>
+  </div>
+</dialog>
+
+<div class="layout">
+  <main id="main">
+    <!-- Bestimmen -->
+    <section id="tab-analyze" class="tab active">
+      <div class="hero">
+        <h1>Wort bestimmen</h1>
+        <p class="muted">Griechisch eingeben – mit oder ohne Akzente. Ohne griechische Tastatur: Beta-Code (<code>lo/gos</code>, <code>a)/nqrwpos</code>) oder Umschrift (<code>logos</code>, <code>anthropos</code>).</p>
+        <form id="analyzeForm" class="searchbar">
+          <input id="analyzeInput" autocomplete="off" spellcheck="false" placeholder="z. B. ἔλυσα, λόγου, anthropon, e)/lusa …">
+          <select id="inputMode" title="Eingabeart für lateinische Buchstaben">
+            <option value="auto">Auto</option>
+            <option value="beta">Beta-Code</option>
+            <option value="translit">Umschrift</option>
+          </select>
+          <button class="primary">Bestimmen</button>
+        </form>
+        <div id="inputPreview" class="preview"></div>
+        <div class="examples">Beispiele:
+          <a href="#" data-ex="ἔλυσα">ἔλυσα</a> <a href="#" data-ex="λόγου">λόγου</a> <a href="#" data-ex="ἀνθρώποις">ἀνθρώποις</a>
+          <a href="#" data-ex="γέγονεν">γέγονεν</a> <a href="#" data-ex="μῆνιν ἄειδε θεὰ Πηληϊάδεω Ἀχιλῆος">μῆνιν ἄειδε θεὰ …</a>
+          <a href="#" data-ex="pempsas">pempsas</a>
+        </div>
+      </div>
+      <div id="analyzeWords" class="word-chips"></div>
+      <div id="analyzeResult"></div>
+    </section>
+
+    <!-- Wörterbuch -->
+    <section id="tab-dict" class="tab">
+      <div class="dict-head">
+        <form id="dictForm" class="searchbar">
+          <input id="dictInput" autocomplete="off" spellcheck="false" placeholder="Griechisches Wort (Anfang) oder Bedeutung suchen …">
+          <select id="dictMode">
+            <option value="greek">Griechisch</option>
+            <option value="meaning">Bedeutung (dt./engl.)</option>
+          </select>
+          <button class="primary">Suchen</button>
+        </form>
+        <div id="letters" class="letters"></div>
+        <div class="dict-opts">
+          <label><input type="checkbox" id="dictDeOnly"> nur Einträge mit deutscher Bedeutung</label>
+          <label><input type="checkbox" id="dictFreq"> nach Häufigkeit sortieren</label>
+          <span id="dictInfo" class="muted"></span>
+        </div>
+      </div>
+      <div id="dictList" class="dict-list"></div>
+    </section>
+
+    <!-- Gemoll (Scan 1908) -->
+    <section id="tab-gemoll" class="tab">
+      <form id="gemollForm" class="searchbar">
+        <input id="gemollInput" autocomplete="off" spellcheck="false" placeholder="Wort im Gemoll suchen – Griechisch, ohne Akzente, Beta-Code oder Umschrift">
+        <button class="primary">Anzeigen</button>
+      </form>
+      <div id="gemollBar" class="gm-bar" hidden>
+        <div class="gm-info" id="gemollInfo"></div>
+        <div class="gm-tools">
+          <div class="seg" id="gemollMode">
+            <button data-mode="crop" class="on">Eintrag</button>
+            <button data-mode="page">Ganze Seite</button>
+          </div>
+          <button class="ghost" id="gemollPrev" title="Vorige Seite">‹ Seite</button>
+          <button class="ghost" id="gemollNext" title="Nächste Seite">Seite ›</button>
+          <button class="ghost" id="gemollZoomOut" title="Verkleinern">−</button>
+          <span class="gm-zoom" id="gemollZoom">100 %</span>
+          <button class="ghost" id="gemollZoomIn" title="Vergrößern">+</button>
+        </div>
+      </div>
+      <div id="gemollAlt" class="gm-alt" hidden></div>
+      <div id="gemollView" class="gm-view">
+        <div class="empty">
+          <b>Gemoll – Griechisch-deutsches Schul- und Handwörterbuch (1908)</b><br>
+          Suche ein Wort oder öffne es über „Im Gemoll anzeigen“ in einem Wörterbucheintrag.<br>
+          <small>Der Scan wird abschnittsweise angezeigt; die Zuordnung beruht auf einer automatischen Texterkennung.</small>
+        </div>
+      </div>
+    </section>
+
+    <!-- Texte -->
+    <section id="tab-texts" class="tab">
+      <div id="library">
+        <div class="lib-head">
+          <h1>Bibliothek</h1>
+          <input id="libFilter" placeholder="Autor oder Werk filtern …" autocomplete="off">
+          <label class="muted"><input type="checkbox" id="libTbOnly"> nur vollständig annotierte Texte</label>
+        </div>
+        <div class="lib-body">
+          <aside id="catList" class="cat-list"></aside>
+          <div id="workList" class="work-list"></div>
+        </div>
+      </div>
+      <div id="reader" hidden>
+        <div class="reader-bar">
+          <button id="backToLib" class="ghost">← Bibliothek</button>
+          <div class="reader-title"><b id="rTitle"></b><span id="rAuthor" class="muted"></span></div>
+          <div class="reader-nav">
+            <button id="prevPage" class="ghost" title="Vorheriger Abschnitt">‹</button>
+            <select id="pageSelect"></select>
+            <button id="nextPage" class="ghost" title="Nächster Abschnitt">›</button>
+            <button id="fontMinus" class="ghost" title="Schrift kleiner">A−</button>
+            <button id="fontPlus" class="ghost" title="Schrift größer">A+</button>
+          </div>
+        </div>
+        <div id="rNote" class="reader-note"></div>
+        <article id="rText" class="reader-text"></article>
+        <div class="reader-foot">
+          <button id="prevPage2" class="ghost">‹ vorheriger Abschnitt</button>
+          <button id="nextPage2" class="ghost">nächster Abschnitt ›</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Merkliste -->
+    <section id="tab-vocab" class="tab">
+      <div class="lib-head">
+        <h1>Merkliste</h1>
+        <button id="vocabExport" class="ghost">Als Text exportieren</button>
+        <button id="vocabClear" class="ghost">Liste leeren</button>
+      </div>
+      <p class="muted">Wörter mit ☆ im Detailfenster merken. Die Liste wird nur in diesem Browser gespeichert.</p>
+      <div id="vocabList" class="dict-list"></div>
+    </section>
+  </main>
+
+  <aside id="panel" class="panel" aria-hidden="true">
+    <div class="grip" id="panelGrip" title="Größer/kleiner"></div>
+    <div class="panel-head">
+      <span id="panelTitle">Bestimmung</span>
+      <button id="panelClose" class="icon-btn" title="Schließen (Esc)">✕</button>
+    </div>
+    <div id="panelBody" class="panel-body"></div>
+    <div class="panel-nav">
+      <button class="ghost" data-wnav="-1">‹ vorheriges Wort</button>
+      <button class="ghost" data-wnav="1">nächstes Wort ›</button>
+    </div>
+  </aside>
+</div>
+
+<script src="app/greek.js"></script>
+<script src="app/morphrules.js"></script>
+<script src="app/paradigm.js"></script>
+<script src="app/gemoll.js"></script>
+<script src="app/app.js"></script>
+</body>
+</html>

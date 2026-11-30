@@ -1,0 +1,1 @@
+GST.put("lex/o_",{"ο μικρον":[{"l":"ὄ μικρόν","p":"noun","en":["omicron, the name for the fifteenth letter Ο (O), ο (o) of the Ancient Greek alphabet"],"h":"ὂ μικρόν • (ò mikrón) n (indeclinable)"}],"ο, ο":[{"l":"Ο, ο","pa":1,"ps":"als Zahlzeichen, und"}],"ο,τε":[{"l":"ὅ,τε","pa":1}],"ο,ττι":[{"l":"ὅ,ττι","pa":1}]});

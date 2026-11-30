@@ -1,0 +1,1 @@
+GST.put("pape/iy",{"ιψοσ":[["ἰψός","<b>ἰψός</b>, <i>ὁ</i>, erkl. <i>Hesych</i>. durch <i>κισσός</i>. Bei <i>Theophr</i>. ist <i>ἴψος</i> geschrieben u. ein anderer Baum, vielleicht der Korkbaum gemeint."]]});

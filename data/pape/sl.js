@@ -1,0 +1,1 @@
+GST.put("pape/sl",{"σλατι τακοσ":[["σλατί τακος","<b>σλατί τακος</b>, <i>ὁ</i>, eine große Art des Fisches <i>μύλλος</i>,<i> Dorio</i> bei <i>Ath</i>. III, 118 d; auch <i>= σαπέρδης</i>, VII, 308 f. – Nach <i>Phot</i>. auch <i>τὸ γυναικεῖον αἰδοῖον</i>."]]});

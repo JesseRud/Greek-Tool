@@ -1,0 +1,1 @@
+GST.put("lsj/sl",{"σλιφομαχοσ":[["σλιφομαχος","<b class=\"g\">σλιφομαχος</b>, <span class=\"gr\">ὁ</span>, <div class=\"s l1\"> <i class=\"tr\">weigher of silphium</i> (?), dub. in <span class=\"bi\">Schwyzer 230</span> (Cyrenaic vase, vi B.C.).</div>"]]});

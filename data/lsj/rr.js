@@ -1,0 +1,1 @@
+GST.put("lsj/rr",{"ρροπια":[["ρροπία","<b class=\"g\">ρροπία</b>, <span class=\"gr\">ἡ</span>, <div class=\"s l1\"> <i class=\"tr\">quick change,</i> <span class=\"g\">τῆς ὥρας</span> <span class=\"bi\">Vett.Val. 299.35</span> .</div>"]]});

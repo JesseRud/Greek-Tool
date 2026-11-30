@@ -1,0 +1,1 @@
+GST.put("lex/l",{"λ":[{"l":"λ","s":"λ, λάμβδα, or better λάβδα (v. sub voc.), τό, indecl., twelfth (later eleventh) letter of the Gr. alphabet: as numeral λ…","x":1,"f":2},{"l":"Λ","s":"os hyoïdes","x":1}]});

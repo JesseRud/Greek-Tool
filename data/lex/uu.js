@@ -1,0 +1,1 @@
+GST.put("lex/uu",{"υυ":[{"l":"ΥΥ","p":"name","en":["nomen sacrum form of υἱοῦ (huioû)"],"h":"ΥΥ • (UU)"},{"l":"Υυ","s":"he; hiun; alii dicunt Hyadas dictas vel ab Y littera, vel; hy","x":1}],"υυζω":[{"l":"ὐύζω","s":"make the sound","x":1}],"υυσ":[{"l":"ὑύς","s":"ὑύς, έος, ὁ,  = υἱός (q.v.).","x":1}]});

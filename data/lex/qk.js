@@ -1,0 +1,1 @@
+GST.put("lex/qk",{"θκε":[{"l":"ΘΚΕ","p":"name","en":["nomen sacrum form of Θεοτόκε (Theotóke)"],"h":"ΘΚΕ • (THKE)"}],"θκν":[{"l":"ΘΚΝ","p":"name","en":["nomen sacrum form of Θεοτόκον (Theotókon)"],"h":"ΘΚΝ • (THKN)"}],"θκω":[{"l":"ΘΚΩ","p":"name","en":["nomen sacrum form of Θεοτόκῳ (Theotókōi)"],"h":"ΘΚΩ • (THKO)"}]});

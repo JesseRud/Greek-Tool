@@ -1,0 +1,1 @@
+GST.put("pape/km",{"κμελεθρον":[["κμέλεθρον","<b>κμέλεθρον</b>, <i>τό</i>, nach <i>Pamphilus</i> in <i>E. M.</i> p. 521, 28 = <i>μέλαθρον</i>."]],"κμητοσ":[["κμητός","<b>κμητός</b>, <i>adj. verb</i>. zu <i>κάμνω</i>, gearbeitet, mit Mühe u. Anstrengung verfertigt; <i>Hesych</i>. erkl. <i>πεποιημένα, πεπονημένα</i>. S. <i>πολύκμ ητος</i>."]]});

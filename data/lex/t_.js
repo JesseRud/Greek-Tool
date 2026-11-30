@@ -1,0 +1,1 @@
+GST.put("lex/t_",{"τ ρομετωπιδιον":[{"l":"τ ρομετωπίδιον","pa":1,"ps":"die vordere od. obere Stirn"}],"τ(2)":[{"l":"τ(2)","pa":1,"ps":"einzeln steht elidirt vor"}],"τ, τ, ταυ":[{"l":"Τ, τ, ταῦ","pa":1,"ps":"indecl. neunzehnter Buchstabe im griechischen Alphabet"}]});

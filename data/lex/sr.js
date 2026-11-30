@@ -1,0 +1,1 @@
+GST.put("lex/sr",{"σρα":[{"l":"ΣΡΑ","p":"name","en":["nomen sacrum form of σωτῆρα (sōtêra)"],"h":"ΣΡΑ • (SRA)"}],"σρι":[{"l":"ΣΡΙ","p":"name","en":["nomen sacrum form of σωτῆρι (sōtêri)"],"h":"ΣΡΙ • (SRI)"}],"σρσ":[{"l":"ΣΡΣ","p":"name","en":["nomen sacrum form of σωτῆρος (sōtêros)"],"h":"ΣΡΣ • (SRS)"}]});

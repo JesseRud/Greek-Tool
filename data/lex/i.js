@@ -1,0 +1,1 @@
+GST.put("lex/i",{"ι":[{"l":"ἵ","p":"pron","en":["she (nominative of οὗ (hoû))"],"h":"ἵ • (hí)","s":"sui; sibi ipsi","x":1,"f":1},{"l":"ἴ","s":"or","x":1,"pa":1,"ps":"Ellendt ein Beispiel wird von den Gramm. angeführt aus.","f":1},{"l":"ἷ","x":1}]});

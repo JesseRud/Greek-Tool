@@ -1,0 +1,1 @@
+GST.put("lex/ez",{"εζεκιασ":[{"l":"Ἑζεκίας","p":"name","de":["männlicher Name"],"f":2}],"εζομαι":[{"l":"ἕζομαι","p":"verb","de":["sich setzen","sich (zum Schutze) niederkauern","zu Boden sinken"],"en":["to sit, sit oneself"],"h":"ἕζομαι • (hézomai)","s":"seat oneself, sit; sank; crouch; sink","x":1,"pa":1,"f":103}]});

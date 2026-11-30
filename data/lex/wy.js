@@ -1,0 +1,1 @@
+GST.put("lex/wy",{"ωψ":[{"l":"ὤψ","p":"noun","en":["to the eye; (possibly) in the face","eye"],"h":"ὤψ • (óps) f (genitive ὠπός); third declension","s":"eye, face, countenance; the face; face","x":1,"pa":1,"ps":"Auge; Antlitz","f":9}],"ωψα":[{"l":"ὠψά","s":"ὠψά, τά,  = τὰ ὀπτητήρια , Hsch. ","x":1}]});

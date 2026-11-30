@@ -1,0 +1,1 @@
+GST.put("lex/w_",{"ω μεγα":[{"l":"ὦ μέγα","p":"noun","en":["omega, the name for the twenty-fourth letter Ω, ω of the Ancient Greek alphabet"],"h":"ὦ μέγα • (ô méga) n (indeclinable)"}],"ω μοι":[{"l":"ὤ μοι","pa":1,"ps":"ᾤμοι, auch"}],"ω ταν":[{"l":"ὦ τᾶν","pa":1}],"ω, ω, ω μεγα":[{"l":"Ω, ω, ὦ μέγα","pa":1,"ps":"zum Unterschiede von"}]});

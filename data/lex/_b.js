@@ -1,0 +1,1 @@
+GST.put("lex/_b",{"-βατησ":[{"l":"-βάτης","p":"suffix","en":["masculine: one who walks on what is defined by the first combining form"],"h":"-βάτης • (-bátes) m (genitive -βάτου); first declension"}],"͵β":[{"l":"͵β","p":"num","de":["δισχίλιοι (dischilioi^☆) ^(→ grc) „zweitausend“"]},{"l":"͵Β","p":"num","de":["δισχίλιοι (dischilioi^☆) ^(→ grc) „zweitausend“"]}]});

@@ -1,0 +1,1 @@
+GST.put("lex/_x",{"-χι":[{"l":"-χι","p":"particle","en":["emphatic particle"],"h":"-χι • (-khi)"}],"͵χ":[{"l":"͵Χ","p":"num","de":["ἑξήκοντα μυριάδες (hexēkonta myriades^☆) ^(→ grc) „sechshunderttausend“"]},{"l":"͵χ","p":"num","de":["ἑξήκοντα μυριάδες (hexēkonta myriades^☆) ^(→ grc) „sechshunderttausend“"]}]});

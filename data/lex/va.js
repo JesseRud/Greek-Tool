@@ -1,0 +1,1 @@
+GST.put("lex/va",{"ϝανακισια":[{"l":"ϝανακισία","x":1}],"ϝαριχοσ":[{"l":"ϝάριχος","p":"noun","en":["lamb"],"h":"ϝάριχος • (wárikhos) ? (genitive ϝάριχo); second declension"}],"ϝαυ":[{"l":"ϝαῦ","p":"noun","en":["wau (the letter Ϝ, later called δίγαμμα (dígamma))"],"h":"*ϝαῦ • (*waû) n (indeclinable)"}]});

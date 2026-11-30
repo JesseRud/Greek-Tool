@@ -1,0 +1,1 @@
+GST.put("pape/_s",{"-σειω":[["-σείω","<b>-σείω</b>, Endung der Verba, die ein Verlangen zu einer Handlung ausdrücken, <i>desiderativa</i>, vom <i>fut</i>. abzuleiten, <i>πολεμέω, πολεμήσω, πολεμησείω</i>."]]});

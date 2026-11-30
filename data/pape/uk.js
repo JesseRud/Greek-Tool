@@ -1,0 +1,1 @@
+GST.put("pape/uk",{"υκησ":[["ὕκης","<b>ὕκης</b>, auch <i>ὕκκης</i> und <i>ὗκος, ὁ</i>, u. <i>ὕκκη, ἡ</i>, ein Meerfisch, dor. statt <i>ἐρυθρῖνος</i>, <i>Antimach</i>. 21 u. A. S. <i>Ath</i>. VII, 327 a; <i>Hesych</i>."]]});

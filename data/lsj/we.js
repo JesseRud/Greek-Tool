@@ -1,0 +1,1 @@
+GST.put("lsj/we",{"ωειδησ":[["ᾠειδής","<b class=\"g\">ᾠειδής</b>, <div class=\"s l1\"> <span class=\"gr\">f.l. for</span> <span class=\"g\">ᾠοειδής</span> , <span class=\"bi\">D.S. 32.10</span>.</div>"]],"ωεον":[["ὤεον","<b class=\"g\">ὤεον</b>, <span class=\"gr\">τό</span>, <div class=\"s l1\"> <span class=\"gr\">v.</span> <span class=\"g\">ᾠόν.</span> </div>"]]});

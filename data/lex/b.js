@@ -1,0 +1,1 @@
+GST.put("lex/b",{"β":[{"l":"β","s":"β, βῆτα, indecl., second letter of the Gr. alphabet: hence as numeral, β́  = δύο and δεύτερος, but  β’  = 2,000.  II. to…","x":1,"f":41},{"l":"Β","pa":1,"ps":"zweiter Buchstab des griechischen Alphabets","f":2}]});

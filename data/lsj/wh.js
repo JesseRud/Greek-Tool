@@ -1,0 +1,1 @@
+GST.put("lsj/wh",{"ωη":[["ὠή","<b class=\"g\">ὠή</b>, a cry or call, <div class=\"s l1\"> <i class=\"tr\">holla!</i> <span class=\"bi\">A. Eu. 94</span>, <span class=\"bi\">E. Cyc. 51</span> (lyr.), al., and once in Prose, <span class=\"bi\">X. Cyn. 6.19</span>.</div>"]]});

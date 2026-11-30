@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gemoll Seitenprüfung</title>
+<link rel="stylesheet" href="app/fonts/fonts.css">
+<link rel="stylesheet" href="app/style.css">
+<style>
+  body { display: block; height: auto; }
+  .rv-top { position: sticky; top: 0; z-index: 10; background: var(--surface); border-bottom: 1px solid var(--line); padding: 10px 20px; display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+  .rv-top h1 { font-size: 17px; margin: 0 12px 0 0; }
+  .rv-top .grow { flex: 1; }
+  .seg { display: flex; border: 1px solid var(--line); border-radius: 8px; overflow: hidden; }
+  .seg button { border: 0; background: var(--surface); padding: 6px 12px; cursor: pointer; font-size: 13px; }
+  .seg button.on { background: var(--accent); color: #fff; }
+  .progress { font-size: 13px; color: var(--muted); }
+  .bar2 { width: 160px; height: 6px; background: var(--surface-2); border-radius: 3px; overflow: hidden; }
+  .bar2 i { display: block; height: 100%; background: var(--accent); width: 0; }
+  .rv-main { max-width: 1180px; margin: 0 auto; padding: 16px 20px 80px; }
+  .help { font-size: 13px; color: var(--muted); margin: 6px 0 16px; }
+  .rv-card { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; margin: 14px 0; box-shadow: var(--shadow); }
+  .rv-card.checked { opacity: .55; }
+  .rv-card.checked:focus-within { opacity: 1; }
+  .rv-head { display: flex; gap: 10px; align-items: baseline; flex-wrap: wrap; font-size: 13px; }
+  .rv-head b { font-size: 15px; }
+  .rv-head .flag { color: #b3261e; }
+  .rv-head .spacer { flex: 1; }
+  .crop { background-repeat: no-repeat; background-color: #fff; border: 1px solid var(--line); border-radius: 6px; margin: 8px 0; }
+  .fields { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+  .colbox { border: 1px dashed var(--line); border-radius: 8px; padding: 8px; }
+  .colbox h4 { margin: 0 0 6px; font-size: 11px; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); }
+  .fld { margin: 6px 0; }
+  .fld label { display: flex; justify-content: space-between; font-size: 12px; color: var(--muted); }
+  .fld input { width: 100%; font: 19px var(--greek); padding: 5px 8px; border: 1px solid var(--line); border-radius: 7px; background: var(--surface); color: var(--text); }
+  .fld input.changed { border-color: var(--accent); background: var(--accent-soft); }
+  .fld .warn { color: #b3261e; font-size: 12px; min-height: 0; }
+  .fld .ecrop { margin: 4px 0 0; }
+  .ctx { font-size: 12px; color: var(--muted); font-family: var(--greek); }
+  .overlay { position: fixed; inset: 0; background: rgba(0,0,0,.6); z-index: 50; display: flex; justify-content: center; overflow: auto; padding: 20px; }
+  .overlay img { max-width: min(1400px, 100%); height: auto; background: #fff; }
+  .overlay button { position: fixed; top: 14px; right: 18px; }
+  .toast { position: fixed; bottom: 20px; left: 50%; transform: translateX(-50%); background: var(--text); color: var(--bg); padding: 8px 16px; border-radius: 8px; font-size: 14px; z-index: 60; }
+  @media (max-width: 700px) { .fields { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<header class="rv-top">
+  <h1>Gemoll · Seitenindex prüfen</h1>
+  <div class="seg" id="filters">
+    <button data-f="flag">Markiert</button>
+    <button data-f="low" class="on">Konfidenz &lt; 0,7</button>
+    <button data-f="open">Ungeprüft</button>
+    <button data-f="all">Alle</button>
+  </div>
+  <label class="progress"><input type="checkbox" id="showEntries"> Eintragszeilen immer zeigen</label>
+  <span class="grow"></span>
+  <span class="progress" id="progressText"></span>
+  <div class="bar2"><i id="progressBar"></i></div>
+  <button class="ghost" id="exportBtn" title="CSV herunterladen">CSV ⤓</button>
+  <button class="primary" id="saveBtn" style="padding:7px 16px">Speichern</button>
+</header>
+<main class="rv-main">
+  <p class="help">Pro Seite: Kopfzeile des Scans oben, darunter die vier Spaltengrenzen (erstes/letztes Lemma je Spalte). Akzente sind egal (es wird normalisiert); ohne griechische Tastatur Beta-Code tippen, z. B. <code>a)gaqo/s</code>.
+  <b>Enter</b> = nächstes Feld, im letzten Feld: Seite als geprüft markieren und weiter. <b>Strg+S</b> speichert nach <code>data\gemoll\seitenindex.csv</code> (mit Sicherungskopie).</p>
+  <div id="list"><div class="loading">lädt …</div></div>
+</main>
+<script src="app/greek.js"></script>
+<script src="data/gemoll/review_boxes.js"></script>
+<script src="app/gemoll-review.js"></script>
+</body>
+</html>

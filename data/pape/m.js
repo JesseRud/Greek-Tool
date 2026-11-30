@@ -1,0 +1,1 @@
+GST.put("pape/m",{"μ":[["μ'","<b>μ'</b> ist gew. aus <i>με</i> apostrophirt, selten bei den Epikern aus <i>μοι</i>, <i>Il</i>. 9, 673. 10, 544. 13, 481 <i>Od</i>. 4, 367; nie aus <i>μά</i> u. <i>μή</i>, von denen letzteres nur die Synizesis erleidet."]]});

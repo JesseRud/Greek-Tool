@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gemoll Einträge</title>
+<link rel="stylesheet" href="app/fonts/fonts.css">
+<link rel="stylesheet" href="app/style.css">
+<style>
+  body { display: block; height: auto; }
+  .rv-top { position: sticky; top: 0; z-index: 10; background: var(--surface); border-bottom: 1px solid var(--line); padding: 10px 20px; display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+  .rv-top h1 { font-size: 17px; margin: 0 8px 0 0; }
+  .rv-top input { font: 16px var(--greek); padding: 5px 8px; border: 1px solid var(--line); border-radius: 7px; background: var(--surface); color: var(--text); }
+  .rv-top .grow { flex: 1; }
+  .status { font-size: 13px; color: var(--muted); }
+  .wrap { display: grid; grid-template-columns: minmax(0, 1fr) 420px; gap: 16px; padding: 14px 20px 60px; }
+  @media (max-width: 1100px) { .wrap { grid-template-columns: 1fr; } }
+  .pagebox { position: relative; background: #fff; border: 1px solid var(--line); border-radius: 8px; overflow: hidden; cursor: crosshair; align-self: start; }
+  .pagebox img { display: block; width: 100%; height: auto; user-select: none; }
+  .mk { position: absolute; height: 3px; border-radius: 2px; cursor: pointer; opacity: .85; }
+  .mk::after { content: attr(data-n); position: absolute; left: -26px; top: -8px; font: 600 10px var(--ui); color: inherit; }
+  .mk.ok { background: #2e7d32; color: #2e7d32; } .mk.lex { background: #ef6c00; color: #ef6c00; }
+  .mk.bad { background: #c62828; color: #c62828; height: 4px; } .mk.hand { background: #1565c0; color: #1565c0; }
+  .mk.sel { outline: 3px solid var(--accent); outline-offset: 2px; opacity: 1; }
+  .mk.del { background: repeating-linear-gradient(90deg, #c62828 0 6px, transparent 6px 10px); }
+  .side { position: sticky; top: 70px; max-height: calc(100vh - 90px); overflow: auto; }
+  .legend { font-size: 12px; color: var(--muted); display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 8px; }
+  .legend i { display: inline-block; width: 14px; height: 4px; vertical-align: middle; margin-right: 4px; }
+  .erow { display: grid; grid-template-columns: 24px 1fr auto auto; gap: 6px; align-items: center; padding: 3px 6px; border-radius: 6px; }
+  .erow.sel { background: var(--accent-soft); }
+  .erow .n { font-size: 11px; color: var(--muted); text-align: right; }
+  .erow input { width: 100%; font: 17px var(--greek); padding: 3px 6px; border: 1px solid var(--line); border-radius: 6px; background: var(--surface); color: var(--text); }
+  .erow input.changed { border-color: var(--accent); background: var(--accent-soft); }
+  .erow .c { font-size: 11px; color: var(--muted); min-width: 30px; text-align: right; }
+  .erow.deleted input { text-decoration: line-through; opacity: .5; }
+  .colh { font-size: 11px; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); margin: 12px 0 4px; }
+  .toast { position: fixed; bottom: 20px; left: 50%; transform: translateX(-50%); background: var(--text); color: var(--bg); padding: 8px 16px; border-radius: 8px; font-size: 14px; z-index: 60; max-width: 80vw; }
+  .x { border: 0; background: none; cursor: pointer; color: var(--muted); font-size: 15px; }
+</style>
+</head>
+<body>
+<header class="rv-top">
+  <h1>Gemoll · Einträge prüfen</h1>
+  <a href="gemoll-pruefung.html" class="status">↔ Seitenindex</a>
+  <button class="ghost" id="prev">‹</button>
+  <input id="pageInput" size="5" title="Druckseite">
+  <button class="ghost" id="next">›</button>
+  <input id="lemmaInput" placeholder="Lemma suchen …" size="16" title="Springt zur Seite (Griechisch oder Beta-Code)">
+  <label class="status"><input type="checkbox" id="onlyBad"> nur Seiten mit vielen unsicheren Einträgen (›)</label>
+  <span class="grow"></span>
+  <span class="status" id="status"></span>
+  <button class="ghost" id="saveBtn">Speichern</button>
+  <button class="primary" id="applyBtn" style="padding:7px 14px">Speichern &amp; übernehmen</button>
+</header>
+<div class="wrap">
+  <div class="pagebox" id="pagebox"><img id="pageImg" alt="Seite"></div>
+  <aside class="side">
+    <div class="legend"><span><i style="background:#2e7d32"></i>sicher</span><span><i style="background:#ef6c00"></i>korrigiert/unsicher</span><span><i style="background:#c62828"></i>nicht zugeordnet</span><span><i style="background:#1565c0"></i>von Hand</span></div>
+    <p class="status">Lemma im Feld ändern · ✕ löscht einen falsch erkannten Eintrag · <b>Klick in den Scan</b> auf eine Zeile ohne Markierung fügt einen fehlenden Eintrag hinzu. Beta-Code möglich (<code>a)gaqo/s</code>).</p>
+    <div id="elist"></div>
+  </aside>
+</div>
+<script src="app/greek.js"></script>
+<script>
+  // Datenlader vor gemoll.js bereitstellen
+  window.GST = { cache: new Map(), pending: new Map() };
+  GST.put = (k, d) => { GST.cache.set(k, d); const p = GST.pending.get(k); if (p) { GST.pending.delete(k); p.resolve(d); } };
+  GST.load = (path, key) => {
+    key = key || path;
+    if (GST.cache.has(key)) return Promise.resolve(GST.cache.get(key));
+    if (GST.pending.has(key)) return GST.pending.get(key).promise;
+    let resolve; const promise = new Promise(r => { resolve = r; });
+    GST.pending.set(key, { resolve, promise });
+    const s = document.createElement('script'); s.src = 'data/' + path + '.js?t=' + Date.now();
+    s.onload = s.onerror = () => { s.remove(); if (GST.pending.has(key)) { GST.pending.delete(key); GST.cache.set(key, null); resolve(null); } };
+    document.head.appendChild(s);
+    return promise;
+  };
+</script>
+<script src="app/gemoll.js"></script>
+<script src="app/gemoll-entries.js"></script>
+</body>
+</html>

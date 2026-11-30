@@ -1,0 +1,1 @@
+GST.put("lsj/n",{"ν":[["ν","<b class=\"g\">ν</b>, <span class=\"g\">νῦ, <span class=\"gr\">τό</span> </span>, <span class=\"gr\">indecl.</span>, fourteenth (later thirteenth) letter of Greek alphabet; as numeral, <span class=\"g\">ν́</span> = <span class=\"bi\">50</span>, but <span class=\"g\"> ν’ </span> = <span class=\"bi\">50</span>,<span class=\"bi\">000</span>."]]});

@@ -1,0 +1,1 @@
+GST.put("lex/_r",{"-ροσ":[{"l":"-ρός","p":"suffix","en":["-able, tending to be X'ed (for a verb X); a suffix generally deriving adjectives from verbal stems."],"h":"-ρός • (-rós)"}],"͵ρ":[{"l":"͵ρ","p":"num","de":["δεκακισμύριοι (dekakismyrioi^☆) ^(→ grc) „hunderttausend“"]},{"l":"͵Ρ","p":"num","de":["δεκακισμύριοι (dekakismyrioi^☆) ^(→ grc) „hunderttausend“"]}]});

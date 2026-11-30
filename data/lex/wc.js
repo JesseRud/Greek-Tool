@@ -1,0 +1,1 @@
+GST.put("lex/wc",{"ωξ":[{"l":"ὡξ","pa":1}],"ωξε":[{"l":"ᾦξε","s":"ᾦξε,  v. οἴγω. ","x":1}],"ωξοσ":[{"l":"Ὦξος","p":"name","en":["Oxus (a major river in Central Asia; now usually called the Amu Darya)"],"h":"Ὦξος • (Ôxos) m (genitive Ὤξου); second declension"}]});

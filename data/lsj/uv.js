@@ -1,0 +1,1 @@
+GST.put("lsj/uv",{"υϝαισ":[["ὐϝαις","<b class=\"g\">ὐϝαις</b>, <span class=\"gr\">Adv.</span> <div class=\"s l1\"> <i class=\"tr\">in perpetuity,</i> <span class=\"gr\">=</span> <span class=\"g\">εἰς ἀεί</span> , <span class=\"bi\">Inscr.Cypr. 135.10</span> H.</div>"]]});

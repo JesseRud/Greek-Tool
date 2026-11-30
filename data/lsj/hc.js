@@ -1,0 +1,1 @@
+GST.put("lsj/hc",{"ηξισ":[["ἠξις","<b class=\"g\">ἠξις</b>, <span class=\"gr\">εως</span>, <span class=\"gr\">ἡ</span>, (<span class=\"et\">ἥκω</span>) <div class=\"s l1\"> <i class=\"tr\">coming</i>, <span class=\"gr\">v.l. for</span> <span class=\"g\">ἵξις</span> in <span class=\"bi\">E. Tr. 396a</span>p.<span class=\"bi\">AB 99</span>.</div>"]]});

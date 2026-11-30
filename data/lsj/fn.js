@@ -1,0 +1,1 @@
+GST.put("lsj/fn",{"φνει":[["φνεί","<b class=\"g\">φνεί</b>, Comic imitation of the sound <div class=\"s l1\"> <i class=\"tr\">phn,</i> <span class=\"bi\">Luc. Lex. 19</span>; expressing the note of a bird, <span class=\"bi\">Ar. Fr. 885</span>.</div>"]]});

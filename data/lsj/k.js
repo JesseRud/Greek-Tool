@@ -1,0 +1,1 @@
+GST.put("lsj/k",{"κ":[["κ","<b class=\"g\">-κ&lt;&gt;μος,</b> <span class=\"gr\">ον</span>, <div class=\"s l1\"> <i class=\"tr\">with snaky locks,</i> <span class=\"bi\">Nonn. D. 1.18</span>, <span class=\"bi\">47.552</span>.</div>"]]});

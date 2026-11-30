@@ -1,0 +1,1 @@
+GST.put("lex/_c",{"͵ξ":[{"l":"͵Ξ","p":"num","de":["ἑξακισμύριοι (hexakismyrioi^☆) ^(→ grc) „sechzigtausend“"]},{"l":"͵ξ","p":"num","de":["ἑξακισμύριοι (hexakismyrioi^☆) ^(→ grc) „sechzigtausend“"]}]});

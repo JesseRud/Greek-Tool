@@ -1,0 +1,1 @@
+GST.put("lex/ii",{"ιι":[{"l":"Ιι","s":"Ιι, ἰῶτα, τό, indecl., tenth (later ninth) letter of the Gr. alphabet: as numeral ί = 10, but ἱνυμ̓ = 10,000. 0-0. The ι…","x":1}],"ιιζω":[{"l":"ἰίζω","s":"to be like rust, ferruginous","x":1},{"l":"ἰΐζω","pa":1,"ps":"wie Rost aussehen"}]});

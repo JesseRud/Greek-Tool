@@ -1,0 +1,1 @@
+GST.put("lsj/gd",{"γδουποσ":[["γδοῦπος","<b class=\"g\">γδοῦπος</b>, <b class=\"g\">γδουπέω</b>, poet. forms for <span class=\"g\">δοῦπος, δουπέω</span> (esp. in compds., e.g. <span class=\"g\">ἐρίγδουπος, ἐριγδουπέω</span>)<div class=\"s l1\"> <span class=\"g\">, ἐπὶ δ’ ἐγδούπησαν</span> <span class=\"bi\">Il. 11.45</span> .</div>"]]});

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<title>Gemoll Treffertest</title>
+<link rel="stylesheet" href="app/fonts/fonts.css">
+<style>
+  body { font: 14px "Segoe UI", sans-serif; margin: 12px; background: #fff; color: #000; }
+  .row { display: grid; grid-template-columns: 250px 1fr; gap: 10px; border-bottom: 1px solid #ccc; padding: 4px 0; align-items: start; }
+  .q { font: 20px "Gentium Book Plus", serif; }
+  .meta { font-size: 12px; color: #555; }
+  .unsure { color: #b00; font-weight: 600; }
+  canvas { border: 1px solid #ddd; }
+</style>
+</head>
+<body>
+<h3>Gemoll-Treffertest (Stichprobe)</h3>
+<div id="out"></div>
+<script>
+  window.GST = { cache: new Map(), pending: new Map() };
+  GST.put = (k, d) => { GST.cache.set(k, d); const p = GST.pending.get(k); if (p) { GST.pending.delete(k); p.resolve(d); } };
+  GST.load = (path, key) => {
+    key = key || path;
+    if (GST.cache.has(key)) return Promise.resolve(GST.cache.get(key));
+    let resolve; const promise = new Promise(r => { resolve = r; });
+    GST.pending.set(key, { resolve, promise });
+    const s = document.createElement('script'); s.src = 'data/' + path + '.js?t=' + Date.now();
+    s.onload = s.onerror = () => { s.remove(); if (GST.pending.has(key)) { GST.pending.delete(key); GST.cache.set(key, null); resolve(null); } };
+    document.head.appendChild(s); return promise;
+  };
+</script>
+<script src="app/greek.js"></script>
+<script src="app/gemoll.js"></script>
+<script>
+(async () => {
+  const lemmata = await (await fetch('data/gemoll/work/testlemmata.json', { cache: 'no-store' })).json();
+  const out = document.getElementById('out');
+  const imgs = new Map();
+  const img = leaf => {
+    if (!imgs.has(leaf)) imgs.set(leaf, new Promise(res => { const i = new Image(); i.onload = () => res(i); i.src = `data/gemoll/pages/${String(leaf).padStart(4, '0')}.webp`; }));
+    return imgs.get(leaf);
+  };
+  window.results = [];
+  for (const [n, l] of lemmata.entries()) {
+    const r = await Gemoll.search(l);
+    const p = r.parts[0];
+    const im = await img(p.leaf);
+    const h = Math.min(90, p.y1 - p.y0), w = p.x1 - p.x0, k = 0.7;
+    const c = document.createElement('canvas'); c.width = Math.round(w * k); c.height = Math.round(h * k);
+    c.getContext('2d').drawImage(im, p.x0, p.y0, w, h, 0, 0, c.width, c.height);
+    const row = document.createElement('div'); row.className = 'row';
+    row.innerHTML = `<div><span class="meta">${n + 1}.</span> <span class="q">${l}</span><div class="meta">S. ${r.page} · Sp. ${r.col + 1} · gefunden: <b>${r.entry ? r.entry.label : '–'}</b> · ${r.sure ? 'sicher' : '<span class="unsure">vermutet</span>'} (${r.score.toFixed(2)})</div></div>`;
+    row.appendChild(c); out.appendChild(row);
+    results.push({ n: n + 1, q: l, page: r.page, found: r.entry ? r.entry.label : '', sure: r.sure, score: +r.score.toFixed(2) });
+  }
+  document.title = 'fertig';
+})();
+</script>
+</body>
+</html>
